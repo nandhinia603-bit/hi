@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 300px;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #4CAF50;
+}
+
+h2 {
+    margin: 15px 0 5px;
+}
+
+p {
+    color: gray;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <img src="https://via.placeholder.com/120" alt="Profile Picture" class="profile-img">
+
+    <h2 id="name">Nandhini</h2>
+    <p id="designation">Web Developer</p>
+
+    <button onclick="changeProfile()">Change Profile</button>
+</div>
+
+<script>
+function changeProfile() {
+    document.getElementById("name").innerHTML = "John Smith";
+    document.getElementById("designation").innerHTML = "Software Engineer";
+}
+</script>
+
+</body>
+</html>
